@@ -1,63 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Цветочный магазин</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header>
-      <h1>🌸 Цветы с любовью</h1>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#050308" />
+  <title>Rose Experience</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <span class="brand">R O S E <i>✦</i></span>
+      <span class="tag">A LITTLE UNIVERSE FOR YOU</span>
     </header>
 
-    <section class="promotions">
-      <div class="promo-card">
-        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb" alt="Акция 1" />
-        <h3>🎁 Скидка 10% на первый заказ!</h3>
-      </div>
-      <div class="promo-card">
-        <img src="https://images.unsplash.com/photo-1505576399279-565b52f47f13" alt="Акция 2" />
-        <h3>🎉 Букет в подарок на день рождения</h3>
-      </div>
-      <div class="promo-card">
-        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Акция 3" />
-        <h3>🚗 Бесплатная доставка при самовывозе</h3>
-      </div>
+    <section class="scene" aria-label="Интерактивная роза">
+      <canvas id="rose"></canvas>
+      <div class="vignette"></div>
+      <div class="hint" id="hint">Проведи пальцем, чтобы вращать</div>
     </section>
 
-    <section class="flowers-section">
-      <div class="flower-card">
-        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb" alt="Букет 1" />
-        <div class="info">
-          <h4>Букет "Нежность"</h4>
-          <p>1 200 ₽</p>
-          <button>Добавить в корзину</button>
-        </div>
-      </div>
-      <div class="flower-card">
-        <img src="https://images.unsplash.com/photo-1615484478038-8a0f1fb60c86" alt="Букет 2" />
-        <div class="info">
-          <h4>Букет "Любовь"</h4>
-          <p>1 950 ₽</p>
-          <button>Добавить в корзину</button>
-        </div>
-      </div>
-      <div class="flower-card">
-        <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f" alt="Букет 3" />
-        <div class="info">
-          <h4>Букет "Рассвет"</h4>
-          <p>2 500 ₽</p>
-          <button>Добавить в корзину</button>
-        </div>
-      </div>
-      <!-- Добавим больше букетов позже -->
+    <section class="message">
+      <div class="eyebrow">MADE OF A THOUSAND LITTLE THINGS</div>
+      <h1 id="recipient">Для тебя</h1>
+      <p id="note">Некоторые чувства невозможно выразить словами.</p>
     </section>
 
-    <footer>
-      <p>📞 Есть вопросы? Пишите нам: <br />
-      <a href="https://t.me/lekeglass" target="_blank">Telegram</a> | 
-      <a href="https://wa.me/79999999999" target="_blank">WhatsApp</a></p>
-    </footer>
-  </body>
+    <section class="controls">
+      <button class="primary" id="gift">Подарить розу <span>↗</span></button>
+      <button class="secondary" id="scatter">Рассыпать частички</button>
+    </section>
+    <footer>WITH LOVE · ROSE EXPERIENCE</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
 </html>

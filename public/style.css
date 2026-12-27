@@ -1,117 +1,24 @@
-body {
-    margin: 0;
-    font-family: 'Helvetica Neue', sans-serif;
-    background-color: #fff;
-    color: #333;
-  }
-  
-  header {
-    background-color: #fef1f4;
-    padding: 2rem;
-    text-align: center;
-    border-bottom: 2px solid #ffd1dc;
-  }
-  
-  header h1 {
-    font-size: 2.5rem;
-    color: #d6336c;
-    margin: 0;
-  }
-  
-  .promotions {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
-    padding: 2rem;
-    background-color: #fff7f9;
-  }
-  
-  .promo-card {
-    background-color: white;
-    border: 1px solid #f2dede;
-    border-radius: 16px;
-    padding: 1rem;
-    width: 300px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-    transition: transform 0.2s ease;
-  }
-  
-  .promo-card:hover {
-    transform: translateY(-5px);
-  }
-  
-  .promo-card img {
-    width: 100%;
-    border-radius: 12px;
-  }
-  
-  .promo-card h3 {
-    margin-top: 0.5rem;
-    color: #d6336c;
-  }
-  
-  .flowers-section {
-    padding: 2rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 2rem;
-  }
-  
-  .flower-card {
-    border: 1px solid #ffe0ec;
-    border-radius: 16px;
-    overflow: hidden;
-    background-color: #fff;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-    transition: all 0.2s ease;
-  }
-  
-  .flower-card:hover {
-    transform: translateY(-5px);
-  }
-  
-  .flower-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-  }
-  
-  .flower-card .info {
-    padding: 1rem;
-  }
-  
-  .flower-card h4 {
-    margin: 0 0 0.5rem 0;
-  }
-  
-  .flower-card p {
-    margin: 0;
-    font-size: 1.1rem;
-    font-weight: bold;
-    color: #d6336c;
-  }
-  
-  footer {
-    padding: 2rem;
-    background-color: #f8f8f8;
-    text-align: center;
-    font-size: 0.9rem;
-    color: #999;
-  }
-  
-  button {
-    background-color: #d6336c;
-    color: white;
-    padding: 0.7rem 1.2rem;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    font-size: 1rem;
-    margin-top: 1rem;
-  }
-  
-  button:hover {
-    background-color: #c21c5d;
-  }
-  
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+html, body { margin: 0; min-height: 100%; background: #050308; color: #fff; }
+body { overflow: hidden; }
+.app { min-height: 100svh; max-width: 560px; margin: auto; display: flex; flex-direction: column; padding: 22px 22px 16px; }
+.top { display: flex; justify-content: space-between; align-items: center; z-index: 2; }
+.brand { font-size: 13px; letter-spacing: .24em; font-weight: 700; }
+.brand i { color: #ff6ba8; font-style: normal; }
+.tag, .eyebrow, footer { color: #9c8798; font-size: 9px; letter-spacing: .18em; }
+.scene { position: relative; flex: 1; min-height: 340px; margin: 4px -12px 0; overflow: hidden; background: #050308; }
+canvas { width: 100%; height: 100%; display: block; touch-action: pan-y; }
+.vignette { pointer-events: none; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 35%, #050308 82%); }
+.hint { position: absolute; bottom: 8px; width: 100%; text-align: center; color: #806b7c; font-size: 11px; letter-spacing: .04em; }
+.message { text-align: center; padding: 4px 8px 18px; }
+.eyebrow { color: #c45b89; font-size: 8px; }
+h1 { margin: 9px 0 7px; font-family: Georgia, serif; font-weight: 400; font-size: clamp(30px, 8vw, 42px); }
+.message p { color: #a99aa7; font-size: 12px; margin: 0; }
+.controls { display: grid; gap: 9px; padding: 0 4px; }
+button { border: 0; border-radius: 999px; min-height: 49px; font-size: 13px; font-weight: 650; cursor: pointer; }
+.primary { color: #210b17; background: linear-gradient(110deg, #ffb0cf, #ed5d9b); box-shadow: 0 8px 35px #d52d7040; }
+.primary span { margin-left: 8px; }
+.secondary { color: #e7cbd9; background: #ffffff0b; border: 1px solid #ffffff20; }
+footer { text-align: center; padding-top: 15px; font-size: 8px; }
+@media (min-height: 800px) { .scene { min-height: 390px; } .message { padding-bottom: 26px; } }
